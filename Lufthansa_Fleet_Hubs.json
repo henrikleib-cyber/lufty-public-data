@@ -1,0 +1,517 @@
+{
+  "schemaVersion": 1,
+  "organization": "Lufthansa Company",
+  "purpose": "Aircraft home-base and operational-hub lookup for LUFTY LIVE Bot",
+  "source": {
+    "filename": "Lufthansa_Fleet_Hubs.csv",
+    "encoding": "Windows-1252",
+    "hubCodes": {
+      "FRA": "EDDF",
+      "MUC": "EDDM"
+    }
+  },
+  "rules": {
+    "dualHubAircraft": {
+      "aircraftType": "A320",
+      "policy": "balanced_random",
+      "homeAirports": [
+        "EDDF",
+        "EDDM"
+      ],
+      "operationalAirports": [
+        "EDDF",
+        "EDDM"
+      ],
+      "note": "The aircraft may be based at either hub; do not treat one airport as its exclusive base."
+    },
+    "a319": {
+      "registration": "IF-SHWC",
+      "homeAirport": "EDDF",
+      "operationalAirports": [
+        "EDDF",
+        "EDDM"
+      ],
+      "note": "The A319 is based in Frankfurt but may operate flights from Munich as well."
+    },
+    "positionValidation": {
+      "rule": "Use the aircraft's current schedule/position to validate its actual location. This file defines permitted home/operational airports only; it does not assert the aircraft's current airport."
+    }
+  },
+  "counts": {
+    "aircraftRecords": 42,
+    "registrations": 42,
+    "homeAirportAssignments": {
+      "EDDF": 25,
+      "EDDM": 19
+    }
+  },
+  "aircraft": [
+    {
+      "registration": "IF-CRSW",
+      "aircraftType": "A359",
+      "homeAirports": [
+        "EDDF"
+      ],
+      "operationalAirports": [
+        "EDDF"
+      ],
+      "basePolicy": "fixed_home"
+    },
+    {
+      "registration": "IF-TYTJ",
+      "aircraftType": "A359",
+      "homeAirports": [
+        "EDDF"
+      ],
+      "operationalAirports": [
+        "EDDF"
+      ],
+      "basePolicy": "fixed_home"
+    },
+    {
+      "registration": "IF-USFY",
+      "aircraftType": "A359",
+      "homeAirports": [
+        "EDDF"
+      ],
+      "operationalAirports": [
+        "EDDF"
+      ],
+      "basePolicy": "fixed_home"
+    },
+    {
+      "registration": "IF-CDYS",
+      "aircraftType": "A333",
+      "homeAirports": [
+        "EDDF"
+      ],
+      "operationalAirports": [
+        "EDDF"
+      ],
+      "basePolicy": "fixed_home"
+    },
+    {
+      "registration": "IF-HBVH",
+      "aircraftType": "A333",
+      "homeAirports": [
+        "EDDF"
+      ],
+      "operationalAirports": [
+        "EDDF"
+      ],
+      "basePolicy": "fixed_home"
+    },
+    {
+      "registration": "IF-FBQN",
+      "aircraftType": "A333",
+      "homeAirports": [
+        "EDDF"
+      ],
+      "operationalAirports": [
+        "EDDF"
+      ],
+      "basePolicy": "fixed_home"
+    },
+    {
+      "registration": "IF-LXPQ",
+      "aircraftType": "B748",
+      "homeAirports": [
+        "EDDF"
+      ],
+      "operationalAirports": [
+        "EDDF"
+      ],
+      "basePolicy": "fixed_home"
+    },
+    {
+      "registration": "IF-ERKM",
+      "aircraftType": "B748",
+      "homeAirports": [
+        "EDDF"
+      ],
+      "operationalAirports": [
+        "EDDF"
+      ],
+      "basePolicy": "fixed_home"
+    },
+    {
+      "registration": "IF-PRNK",
+      "aircraftType": "B748",
+      "homeAirports": [
+        "EDDF"
+      ],
+      "operationalAirports": [
+        "EDDF"
+      ],
+      "basePolicy": "fixed_home"
+    },
+    {
+      "registration": "IF-JHCK",
+      "aircraftType": "B748",
+      "homeAirports": [
+        "EDDF"
+      ],
+      "operationalAirports": [
+        "EDDF"
+      ],
+      "basePolicy": "fixed_home"
+    },
+    {
+      "registration": "IF-GCHR",
+      "aircraftType": "B789",
+      "homeAirports": [
+        "EDDF"
+      ],
+      "operationalAirports": [
+        "EDDF"
+      ],
+      "basePolicy": "fixed_home"
+    },
+    {
+      "registration": "IF-VWPR",
+      "aircraftType": "B789",
+      "homeAirports": [
+        "EDDF"
+      ],
+      "operationalAirports": [
+        "EDDF"
+      ],
+      "basePolicy": "fixed_home"
+    },
+    {
+      "registration": "IF-WORU",
+      "aircraftType": "B789",
+      "homeAirports": [
+        "EDDF"
+      ],
+      "operationalAirports": [
+        "EDDF"
+      ],
+      "basePolicy": "fixed_home"
+    },
+    {
+      "registration": "IF-AKDA",
+      "aircraftType": "B789",
+      "homeAirports": [
+        "EDDF"
+      ],
+      "operationalAirports": [
+        "EDDF"
+      ],
+      "basePolicy": "fixed_home"
+    },
+    {
+      "registration": "IF-KLXP",
+      "aircraftType": "A21N",
+      "homeAirports": [
+        "EDDF"
+      ],
+      "operationalAirports": [
+        "EDDF"
+      ],
+      "basePolicy": "fixed_home"
+    },
+    {
+      "registration": "IF-WAMZ",
+      "aircraftType": "A21N",
+      "homeAirports": [
+        "EDDF"
+      ],
+      "operationalAirports": [
+        "EDDF"
+      ],
+      "basePolicy": "fixed_home"
+    },
+    {
+      "registration": "IF-QPYJ",
+      "aircraftType": "A21N",
+      "homeAirports": [
+        "EDDF"
+      ],
+      "operationalAirports": [
+        "EDDF"
+      ],
+      "basePolicy": "fixed_home"
+    },
+    {
+      "registration": "IF-NMIA",
+      "aircraftType": "A21N",
+      "homeAirports": [
+        "EDDF"
+      ],
+      "operationalAirports": [
+        "EDDF"
+      ],
+      "basePolicy": "fixed_home"
+    },
+    {
+      "registration": "IF-VBCJ",
+      "aircraftType": "A20N",
+      "homeAirports": [
+        "EDDF"
+      ],
+      "operationalAirports": [
+        "EDDF"
+      ],
+      "basePolicy": "fixed_home"
+    },
+    {
+      "registration": "IF-CEPY",
+      "aircraftType": "A20N",
+      "homeAirports": [
+        "EDDF"
+      ],
+      "operationalAirports": [
+        "EDDF"
+      ],
+      "basePolicy": "fixed_home"
+    },
+    {
+      "registration": "IF-IYVT",
+      "aircraftType": "A20N",
+      "homeAirports": [
+        "EDDF"
+      ],
+      "operationalAirports": [
+        "EDDF"
+      ],
+      "basePolicy": "fixed_home"
+    },
+    {
+      "registration": "IF-PRTG",
+      "aircraftType": "A320",
+      "homeAirports": [
+        "EDDF"
+      ],
+      "operationalAirports": [
+        "EDDF"
+      ],
+      "basePolicy": "fixed_home"
+    },
+    {
+      "registration": "IF-OKUA",
+      "aircraftType": "A388",
+      "homeAirports": [
+        "EDDM"
+      ],
+      "operationalAirports": [
+        "EDDM"
+      ],
+      "basePolicy": "fixed_home"
+    },
+    {
+      "registration": "IF-UKDP",
+      "aircraftType": "A388",
+      "homeAirports": [
+        "EDDM"
+      ],
+      "operationalAirports": [
+        "EDDM"
+      ],
+      "basePolicy": "fixed_home"
+    },
+    {
+      "registration": "IF-MHCB",
+      "aircraftType": "A388",
+      "homeAirports": [
+        "EDDM"
+      ],
+      "operationalAirports": [
+        "EDDM"
+      ],
+      "basePolicy": "fixed_home"
+    },
+    {
+      "registration": "IF-FPMJ",
+      "aircraftType": "A388",
+      "homeAirports": [
+        "EDDM"
+      ],
+      "operationalAirports": [
+        "EDDM"
+      ],
+      "basePolicy": "fixed_home"
+    },
+    {
+      "registration": "IF-XEHU",
+      "aircraftType": "A388",
+      "homeAirports": [
+        "EDDM"
+      ],
+      "operationalAirports": [
+        "EDDM"
+      ],
+      "basePolicy": "fixed_home"
+    },
+    {
+      "registration": "IF-BYWF",
+      "aircraftType": "A388",
+      "homeAirports": [
+        "EDDM"
+      ],
+      "operationalAirports": [
+        "EDDM"
+      ],
+      "basePolicy": "fixed_home"
+    },
+    {
+      "registration": "IF-EJWK",
+      "aircraftType": "A359",
+      "homeAirports": [
+        "EDDM"
+      ],
+      "operationalAirports": [
+        "EDDM"
+      ],
+      "basePolicy": "fixed_home"
+    },
+    {
+      "registration": "IF-HIFP",
+      "aircraftType": "A359",
+      "homeAirports": [
+        "EDDM"
+      ],
+      "operationalAirports": [
+        "EDDM"
+      ],
+      "basePolicy": "fixed_home"
+    },
+    {
+      "registration": "IF-SUXC",
+      "aircraftType": "A359",
+      "homeAirports": [
+        "EDDM"
+      ],
+      "operationalAirports": [
+        "EDDM"
+      ],
+      "basePolicy": "fixed_home"
+    },
+    {
+      "registration": "IF-GABQ",
+      "aircraftType": "A359",
+      "homeAirports": [
+        "EDDM"
+      ],
+      "operationalAirports": [
+        "EDDM"
+      ],
+      "basePolicy": "fixed_home"
+    },
+    {
+      "registration": "IF-YNVA",
+      "aircraftType": "A359",
+      "homeAirports": [
+        "EDDM"
+      ],
+      "operationalAirports": [
+        "EDDM"
+      ],
+      "basePolicy": "fixed_home"
+    },
+    {
+      "registration": "IF-OGKG",
+      "aircraftType": "A359",
+      "homeAirports": [
+        "EDDM"
+      ],
+      "operationalAirports": [
+        "EDDM"
+      ],
+      "basePolicy": "fixed_home"
+    },
+    {
+      "registration": "IF-YWLB",
+      "aircraftType": "A21N",
+      "homeAirports": [
+        "EDDM"
+      ],
+      "operationalAirports": [
+        "EDDM"
+      ],
+      "basePolicy": "fixed_home"
+    },
+    {
+      "registration": "IF-OWFR",
+      "aircraftType": "A21N",
+      "homeAirports": [
+        "EDDM"
+      ],
+      "operationalAirports": [
+        "EDDM"
+      ],
+      "basePolicy": "fixed_home"
+    },
+    {
+      "registration": "IF-OMDK",
+      "aircraftType": "A21N",
+      "homeAirports": [
+        "EDDM"
+      ],
+      "operationalAirports": [
+        "EDDM"
+      ],
+      "basePolicy": "fixed_home"
+    },
+    {
+      "registration": "IF-PMUW",
+      "aircraftType": "A20N",
+      "homeAirports": [
+        "EDDM"
+      ],
+      "operationalAirports": [
+        "EDDM"
+      ],
+      "basePolicy": "fixed_home"
+    },
+    {
+      "registration": "IF-CFPI",
+      "aircraftType": "A20N",
+      "homeAirports": [
+        "EDDM"
+      ],
+      "operationalAirports": [
+        "EDDM"
+      ],
+      "basePolicy": "fixed_home"
+    },
+    {
+      "registration": "IF-XZDQ",
+      "aircraftType": "A320",
+      "homeAirports": [
+        "EDDF",
+        "EDDM"
+      ],
+      "operationalAirports": [
+        "EDDF",
+        "EDDM"
+      ],
+      "basePolicy": "dual_hub_balanced_random"
+    },
+    {
+      "registration": "IF-DTWP",
+      "aircraftType": "A320",
+      "homeAirports": [
+        "EDDF",
+        "EDDM"
+      ],
+      "operationalAirports": [
+        "EDDF",
+        "EDDM"
+      ],
+      "basePolicy": "dual_hub_balanced_random"
+    },
+    {
+      "registration": "IF-SHWC",
+      "aircraftType": "A319",
+      "homeAirports": [
+        "EDDF"
+      ],
+      "operationalAirports": [
+        "EDDF",
+        "EDDM"
+      ],
+      "basePolicy": "fixed_home_eddf_operational_both_hubs"
+    }
+  ]
+}
